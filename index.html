@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hatay Tatlıcısı</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- INTRO -->
+<div id="intro">Hatay Tatlıcısı</div>
+
+<header>Hatay Tatlıcısı</header>
+
+<nav>
+<button onclick="show('tatli')">Tatlılar</button>
+<button onclick="show('icecek')">İçecekler</button>
+</nav>
+
+<!-- ANA YAZI -->
+<div id="home" class="text-box hidden">
+Hatay’ın Bereketli Topraklarından Gelen Tatlı Bir Miras
+
+Yüzyıllar boyunca medeniyetlere ev sahipliği yapan Hatay, yalnızca tarihi ve kültürel zenginliğiyle değil, eşsiz mutfağıyla da insanların gönlünde özel bir yer edinmiştir. Bu kadim şehirde tatlı, sadece bir lezzet değil; misafirperverliğin, paylaşmanın ve birlikteliğin sembolüdür.
+
+Bizim hikâyemiz de Hatay’ın köklü geleneklerinden doğdu. Ustalarımızın yıllar boyunca özenle koruduğu tarifleri, en kaliteli malzemelerle buluşturarak sizlere ulaştırıyoruz. Antakya’nın meşhur künefesinden taş kadayıfına, kerebiçten kabak tatlısına kadar her lezzetimiz, bu toprakların kültürel mirasını yaşatmak için hazırlanıyor.
+
+Hatay’ın bereketli topraklarında yetişen ürünler, geleneksel yöntemlerle işlenerek tatlılarımıza hayat veriyor. Her lokmada geçmişten gelen bir ustalığı, her lezzette nesilden nesile aktarılan bir emeği hissedebilirsiniz.
+
+Bizler için tatlı yapmak yalnızca bir meslek değil; Hatay’ın eşsiz kültürünü yaşatmanın ve paylaşmanın bir yoludur. Sofralarınıza ulaşan her ürünümüzde samimiyet, kalite ve gelenek bir araya gelir.
+
+Sizleri, asırlık lezzetlerin izinde Hatay’ın tatlı dünyasını keşfetmeye davet ediyoruz.
+
+Çünkü her tatlımızda Hatay’ın tarihi, kültürü ve sıcak misafirperverliği saklıdır.
+
+“Bir lokma tatlı, bin yıllık bir miras…” 🍯✨
+</div>
+
+<!-- ÜRÜNLER -->
+<div id="tatli" class="container hidden"></div>
+<div id="icecek" class="container hidden"></div>
+
+<!-- SEPET -->
+<div id="cartBtn" onclick="toggleCart()">🛒 Sepet</div>
+
+<div id="cartBox">
+<div id="cartItems"></div>
+<button onclick="send()">WhatsApp Sipariş</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
